@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Responsive Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="logo">MySite</div>
+
+    <button class="menuBtn" onclick="toggleMenu()">Menu</button>
+
+    <div class="nav" id="nav">
+      <a href="#home" onclick="closeMenu()">Home</a>
+      <a href="#about" onclick="closeMenu()">About</a>
+      <a href="#services" onclick="closeMenu()">Services</a>
+      <a href="#contact" onclick="closeMenu()">Contact</a>
+      <button class="modeBtn" onclick="toggleMode()">Dark Mode</button>
+    </div>
+  </div>
+
+  <div class="container" id="home">
+    <h1>Welcome to My Website</h1>
+    <p>This website is responsive and interactive using HTML, CSS and JavaScript.</p>
+    <button class="primary" onclick="showWelcome()">Click Me</button>
+    <p id="welcomeMsg"></p>
+  </div>
+
+  <div class="container" id="about">
+    <h2>About</h2>
+    <p>
+      This is a simple demo website created for a Web Technology assignment.
+      It contains responsive design and JavaScript interactions.
+    </p>
+  </div>
+
+  <div class="container" id="services">
+    <h2>Services</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Service 1</h3>
+        <p>Simple responsive card layout.</p>
+      </div>
+      <div class="card">
+        <h3>Service 2</h3>
+        <p>Works on mobile and desktop.</p>
+      </div>
+      <div class="card">
+        <h3>Service 3</h3>
+        <p>Interactive features using JS.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="container" id="contact">
+    <h2>Contact</h2>
+
+    <form onsubmit="return validateForm()" class="formBox">
+      <label>Name</label><br>
+      <input type="text" id="name" placeholder="Enter name"><br>
+      <small id="nameErr" class="err"></small><br>
+
+      <label>Email</label><br>
+      <input type="text" id="email" placeholder="Enter email"><br>
+      <small id="emailErr" class="err"></small><br>
+
+      <label>Message</label><br>
+      <textarea id="message" placeholder="Enter message"></textarea><br>
+      <small id="msgErr" class="err"></small><br><br>
+
+      <button class="primary" type="submit">Send</button>
+      <button type="reset">Clear</button>
+    </form>
+  </div>
+
+  <div class="footer">
+    <p>Made using HTML, CSS, JavaScript | Deployed on GitHub Pages / Netlify</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
